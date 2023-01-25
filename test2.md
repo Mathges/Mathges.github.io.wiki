@@ -4,4 +4,4 @@ dbezlj
 
 ## deznjlez
 
-**ndez** $ndkel*
+**ndez** *$ndkel*
